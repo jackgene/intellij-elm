@@ -10,4 +10,6 @@ dist/
 testData/
 .intellijPlatform/
 
+.crush.json
+
 .DS_Store
