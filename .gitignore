@@ -8,4 +8,6 @@ out/
 gen/
 dist/
 testData/
+.intellijPlatform/
 
+.DS_Store
